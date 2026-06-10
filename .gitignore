@@ -1,0 +1,4 @@
+.env
+*.json
+.dist
+__pycache__/
